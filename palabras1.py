@@ -5,7 +5,8 @@ def contar_palabras(archivo):
         num_palabras = len(palabras)
         return num_palabras
 
-archivo = '/home/jitter/Desktop/palabras.txt'
-total_palabras = contar_palabras(archivo)
-print("El total de palabras es:", total_palabras)
 
+if __name__ == "__main__":
+    archivo = '/home/jitter/Desktop/palabras.txt'
+    total_palabras = contar_palabras(archivo)
+    print("El total de palabras es:", total_palabras)
